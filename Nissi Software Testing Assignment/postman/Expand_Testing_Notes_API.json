@@ -1,0 +1,292 @@
+{
+  "info": {
+    "_postman_id": "43846ed8-f161-48f4-9148-e0bb73298607",
+    "name": "My Collection",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60954131",
+    "_collection_link": "https://go.postman.co/collection/60954131-43846ed8-f161-48f4-9148-e0bb73298607?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "01 - Register User",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://practice.expandtesting.com/notes/api/users/register",
+          "protocol": "https",
+          "host": [
+            "practice",
+            "expandtesting",
+            "com"
+          ],
+          "path": [
+            "notes",
+            "api",
+            "users",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "02 - Login User",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "03 - Get User Profile",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "04 - Create Note",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-auth-token",
+            "value": "b9421343a80f412aa5a9c29f14e7b622473a2b8479424229b9a19631eec5ad22"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "title",
+              "value": "",
+              "description": "Testing Notes API using Postman"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://practice.expandtesting.com/notes/api/notes",
+          "protocol": "https",
+          "host": [
+            "practice",
+            "expandtesting",
+            "com"
+          ],
+          "path": [
+            "notes",
+            "api",
+            "notes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05 - Get All Notes",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-auth-token",
+            "value": "b9421343a80f412aa5a9c29f14e7b622473a2b8479424229b9a19631eec5ad22"
+          }
+        ],
+        "url": {
+          "raw": "https://practice.expandtesting.com/notes/api/notes",
+          "protocol": "https",
+          "host": [
+            "practice",
+            "expandtesting",
+            "com"
+          ],
+          "path": [
+            "notes",
+            "api",
+            "notes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "06 - Get Note By ID",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-auth-token",
+            "value": "b9421343a80f412aa5a9c29f14e7b622473a2b8479424229b9a19631eec5ad22"
+          }
+        ],
+        "url": {
+          "raw": "https://practice.expandtesting.com/notes/api/notes/ 6b25594cd8a0010267b969e2",
+          "protocol": "https",
+          "host": [
+            "practice",
+            "expandtesting",
+            "com"
+          ],
+          "path": [
+            "notes",
+            "api",
+            "notes",
+            " 6b25594cd8a0010267b969e2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "07 - Update Note",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "x-auth-token",
+            "value": "b9421343a80f412aa5a9c29f14e7b622473a2b8479424229b9a19631eec5ad2"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Updated Testing Note\",\r\n  \"description\": \"Updated using Postman PUT request\",\r\n  \"category\": \"Work\",\r\n  \"completed\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://practice.expandtesting.com/notes/api/notes/6b25594cd8a0010267b969e2",
+          "protocol": "https",
+          "host": [
+            "practice",
+            "expandtesting",
+            "com"
+          ],
+          "path": [
+            "notes",
+            "api",
+            "notes",
+            "6b25594cd8a0010267b969e2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "08 - Update Note Status",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "x-auth-token",
+            "value": "b9421343a80f412aa5a9c29f14e7b622473a2b8479424229b9a19631eec5ad22"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"completed\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://practice.expandtesting.com/notes/api/notes/6b25594cd8a0010267b969e2",
+          "protocol": "https",
+          "host": [
+            "practice",
+            "expandtesting",
+            "com"
+          ],
+          "path": [
+            "notes",
+            "api",
+            "notes",
+            "6b25594cd8a0010267b969e2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "09 - Delete Note",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "x-auth-token",
+            "value": "b9421343a80f412aa5a9c29f14e7b622473a2b8479424229b9a19631eec5ad22"
+          }
+        ],
+        "url": {
+          "raw": "https://practice.expandtesting.com/notes/api/notes/6b25594cd8a0010267b969e2",
+          "protocol": "https",
+          "host": [
+            "practice",
+            "expandtesting",
+            "com"
+          ],
+          "path": [
+            "notes",
+            "api",
+            "notes",
+            "6b25594cd8a0010267b969e2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "10 - Verify Deleted Note",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-auth-token",
+            "value": "b9421343a80f412aa5a9c29f14e7b622473a2b8479424229b9a19631eec5ad22"
+          }
+        ],
+        "url": {
+          "raw": "https://practice.expandtesting.com/notes/api/notes/6b25594cd8a0010267b969e",
+          "protocol": "https",
+          "host": [
+            "practice",
+            "expandtesting",
+            "com"
+          ],
+          "path": [
+            "notes",
+            "api",
+            "notes",
+            "6b25594cd8a0010267b969e"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
